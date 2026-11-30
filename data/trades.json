@@ -8430,5 +8430,53 @@
   "owner": "self",
   "amount": "$1,001 - $15,000",
   "description": null
+ },
+ {
+  "id": "S:1d75cb4e-2c07-44bc-b985-ef13e1142388:0",
+  "chamber": "Senate",
+  "politician": "John W Hickenlooper",
+  "district": "",
+  "filed": "2026-11-29",
+  "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "ticker": "FWONK",
+  "asset": "Liberty Media Corporation - Series C Common Stock",
+  "asset_type": "stock",
+  "type": "sell (partial)",
+  "traded": "2026-11-09",
+  "owner": "spouse",
+  "amount": "$100,001 - $250,000",
+  "description": null
+ },
+ {
+  "id": "S:1d75cb4e-2c07-44bc-b985-ef13e1142388:1",
+  "chamber": "Senate",
+  "politician": "John W Hickenlooper",
+  "district": "",
+  "filed": "2026-11-29",
+  "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "ticker": "SIRI",
+  "asset": "SiriusXM Holdings Inc. - Common Stock",
+  "asset_type": "stock",
+  "type": "sell (partial)",
+  "traded": "2026-11-04",
+  "owner": "spouse",
+  "amount": "$50,001 - $100,000",
+  "description": "Underlying asset of Fidelity Brokerage Account"
+ },
+ {
+  "id": "S:1d75cb4e-2c07-44bc-b985-ef13e1142388:2",
+  "chamber": "Senate",
+  "politician": "John W Hickenlooper",
+  "district": "",
+  "filed": "2026-11-29",
+  "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "ticker": "SIRI",
+  "asset": "SiriusXM Holdings Inc. - Common Stock",
+  "asset_type": "stock",
+  "type": "sell",
+  "traded": "2026-10-29",
+  "owner": "spouse",
+  "amount": "$100,001 - $250,000",
+  "description": "Underyling asset of UBS Brokerage Account"
  }
 ]
