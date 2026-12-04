@@ -9758,5 +9758,21 @@
   "owner": "spouse",
   "amount": "$250,001 - $500,000",
   "description": null
+ },
+ {
+  "id": "H:20035601:0",
+  "chamber": "House",
+  "politician": "Debbie Dingell",
+  "district": "MI06",
+  "filed": "2026-12-02",
+  "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+  "ticker": "KO",
+  "asset": "Coca-Cola Company",
+  "asset_type": "stock",
+  "type": "sell",
+  "traded": "2026-11-23",
+  "owner": "self",
+  "amount": "$15,001 - $50,000",
+  "description": null
  }
 ]
