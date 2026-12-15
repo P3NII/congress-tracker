@@ -10878,5 +10878,21 @@
   "owner": "self",
   "amount": "$1,001 - $15,000",
   "description": null
+ },
+ {
+  "id": "H:20037991:0",
+  "chamber": "House",
+  "politician": "Nancy Pelosi",
+  "district": "CA11",
+  "filed": "2026-12-11",
+  "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+  "ticker": null,
+  "asset": "1635 Chestnut Street",
+  "asset_type": "ot",
+  "type": "buy",
+  "traded": "2026-11-16",
+  "owner": "spouse",
+  "amount": "$1,000,001 - $5,000,000",
+  "description": "Purchase of residential investment condominium."
  }
 ]
