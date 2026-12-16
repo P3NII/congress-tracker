@@ -1,10 +1,14 @@
-# Congress trades: morning report for Tuesday, December 15, 2026
+# Congress trades: morning report for Wednesday, December 16, 2026
 
-**1 new transactions** from 1 newly published filings · all sources OK
+**14 new transactions** from 5 newly published filings · all sources OK
 
 ## 1. Newly disclosed trades made before a big move (±10% or more)
 
-None in today's new filings.
+| Politician | Ticker | Type | Traded | Filed (lag) | Amount | Trade→filed | Best move* | Trade→now | S&P 500 same period | Since filed |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jonathan Jackson (joint) · House | **PANW** | buy | 2026-11-17 | 2026-12-14 (27d) | $50,001 - $100,000 | +39.1% | +52.3% | +39.1% | -4.8% | +0.0% |
+| Jonathan Jackson (joint) · House | **NVDA** | sell (partial) | 2026-11-02 | 2026-12-14 (42d) | $15,001 - $50,000 | -38.7% | -38.7% | -38.7% | -7.3% | +0.0% |
+| Jonathan Jackson (spouse) · House | **PANW** | buy | 2026-11-19 | 2026-12-14 (25d) | $15,001 - $50,000 | +18.9% | +30.2% | +18.9% | -2.6% | +0.0% |
 
 ## 2. Same, from filings published in the last 30 days (for context)
 
@@ -32,7 +36,14 @@ Last close is yesterday's close. Log your paper entry at today's open price, not
 
 | Ticker | Politician | Amount | Traded | Last close | Trade→now | Bought by 2+ members (30d) |
 |---|---|---|---|---|---|---|
-| – | No new purchases today | | | | | |
+| **PANW** | Jonathan Jackson (joint) · House | $50,001 - $100,000 | 2026-11-17 | $430.13 | +39.1% |  |
+| **PANW** | Jonathan Jackson (spouse) · House | $15,001 - $50,000 | 2026-11-19 | $430.13 | +18.9% |  |
+| **WFC** | A. Mitchell McConnell, Jr. (spouse) · Senate | $15,001 - $50,000 | 2026-12-01 | $73.94 | -9.3% |  |
+| **ELF** | Jonathan Jackson (spouse) · House | $1,001 - $15,000 | 2026-11-30 | $113.06 | -2.3% |  |
+
+## 4. New sales (5)
+
+C (Jackson), DDOG (Jackson), GH (Jackson), NVDA (Jackson), WMB (Jackson)
 
 ---
 *Best move: largest gain after the trade date for buys, largest drop for sells, measured on daily closes. Option trades show the move in the underlying stock; the option itself would have moved several times more. Filings are published up to 45 days after the trade, and amounts are ranges. This is a research tool, not investment advice.*
