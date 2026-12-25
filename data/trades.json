@@ -63694,5 +63694,21 @@
   "owner": "spouse",
   "amount": "$1,001 - $15,000",
   "description": "Account ending in x0199 Curtis - Fidelity Brokerage #2 (Owner: SP) Account ending in x6899 Curtis - Fidelity Rollover IRA (Owner: SP) Account ending in x1528 Curtis - Fidelity Roth IRA (Owner: SP) Account ending in x0520 Delta Pension Lucy - Fidelity Rollover IRA Account ending in x5625"
+ },
+ {
+  "id": "H:20038106:0",
+  "chamber": "House",
+  "politician": "Dwight Evans",
+  "district": "PA03",
+  "filed": "2026-12-23",
+  "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+  "ticker": "NVDA",
+  "asset": "NVIDIA Corporation - Common Stock",
+  "asset_type": "stock",
+  "type": "sell",
+  "traded": "2026-12-11",
+  "owner": "self",
+  "amount": "$1,001 - $15,000",
+  "description": null
  }
 ]
