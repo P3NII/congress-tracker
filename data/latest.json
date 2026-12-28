@@ -1,33 +1,6 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "errors": [],
- "new": [
-  {
-   "id": "H:20038106:0",
-   "chamber": "House",
-   "politician": "Dwight Evans",
-   "district": "PA03",
-   "filed": "2026-12-23",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
-   "ticker": "NVDA",
-   "asset": "NVIDIA Corporation - Common Stock",
-   "asset_type": "stock",
-   "type": "sell",
-   "traded": "2026-12-11",
-   "owner": "self",
-   "amount": "$1,001 - $15,000",
-   "description": null,
-   "priced": true,
-   "px_trade": 127.53,
-   "px_filed": 140.81,
-   "px_now": 141.83,
-   "move_to_filed": 10.4,
-   "move_to_now": 11.2,
-   "move_since_filed": 0.7,
-   "max_up": 11.2,
-   "max_down": -6.5,
-   "spy_move_to_now": 5.3
-  }
- ],
+ "new": [],
  "unparsed": []
 }
