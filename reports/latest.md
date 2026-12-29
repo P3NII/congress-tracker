@@ -1,4 +1,4 @@
-# Congress trades: morning report for Monday, December 28, 2026
+# Congress trades: morning report for Tuesday, December 29, 2026
 
 **0 new transactions** from 0 newly published filings · all sources OK
 
@@ -10,21 +10,21 @@ None in today's new filings.
 
 | Politician | Ticker | Type | Traded | Filed (lag) | Amount | Trade→filed | Best move* | Trade→now | S&P 500 same period | Since filed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Lucia Kay McBath (spouse) · House | **NVDA** | buy | 2019-08-23 to 2026-06-30 | 2026-12-22 (2678d) | 16 trades, $44,016 - $310,000 | +3256.4% | +5841.6% | +3425.8% | +188.8% | +5.0% |
-| Lucia Kay McBath (spouse) · House | **AVGO** | buy | 2019-08-23 to 2026-06-30 | 2026-12-22 (2678d) | 10 trades, $10,010 - $150,000 | +1606.1% | +2001.3% | +1666.3% | +188.8% | +3.5% |
-| Lucia Kay McBath (spouse) · House | **MU** | buy | 2023-02-23 to 2026-08-20 | 2026-12-22 (1398d) | 10 trades, $10,010 - $150,000 | +1237.4% | +1996.6% | +1184.8% | +93.9% | -3.9% |
-| Lucia Kay McBath (spouse) · House | **LLY** | buy | 2019-11-27 to 2026-09-23 | 2026-12-22 (2582d) | 7 trades, $7,007 - $105,000 | +1117.1% | +1229.2% | +1141.1% | +159.5% | +2.0% |
-| Lucia Kay McBath (spouse) · House | **WDC** | buy | 2025-02-06 to 2026-10-31 | 2026-12-22 (684d) | 6 trades, $6,006 - $90,000 | +625.1% | +1438.1% | +635.2% | +24.6% | +1.4% |
-| Lucia Kay McBath (spouse) · House | **AAPL** | buy | 2019-08-23 to 2026-07-22 | 2026-12-22 (2678d) | 19 trades, $33,019 - $320,000 | +603.1% | +638.1% | +608.7% | +188.8% | +0.8% |
-| Lucia Kay McBath · House | **NVDA** | buy | 2022-03-14 | 2026-12-22 (1744d) | $1,001 - $15,000 | +536.2% | +1026.2% | +568.3% | +89.3% | +5.0% |
-| Lucia Kay McBath · House | **GE** | buy | 2022-03-14 | 2026-12-22 (1744d) | $1,001 - $15,000 | +518.0% | +576.2% | +538.5% | +89.3% | +3.3% |
-| Lucia Kay McBath (spouse) · House | **AMD** | buy | 2023-02-23 to 2026-11-25 | 2026-12-22 (1398d) | 10 trades, $10,010 - $150,000 | +496.4% | +714.3% | +501.8% | +93.9% | +0.9% |
-| Lucia Kay McBath · House | **CEG** | buy | 2022-03-14 to 2025-11-13 | 2026-12-22 (1744d) | 3 trades, $3,003 - $45,000 | +469.5% | +716.4% | +459.4% | +89.3% | -1.8% |
-| Lucia Kay McBath (spouse) · House | **GE** | buy | 2023-02-23 to 2023-09-11 | 2026-12-22 (1398d) | 2 trades, $2,002 - $30,000 | +435.9% | +486.4% | +453.7% | +93.9% | +3.3% |
-| Lucia Kay McBath (spouse) · House | **META** | buy | 2022-10-05 to 2026-11-12 | 2026-12-22 (1539d) | 9 trades, $9,009 - $135,000 | +432.2% | +471.5% | +429.5% | +106.9% | -0.5% |
-| Lucia Kay McBath (spouse) · House | **PANW** | buy | 2023-02-23 to 2026-09-23 | 2026-12-22 (1398d) | 7 trades, $7,007 - $105,000 | +422.3% | +430.8% | +428.2% | +93.9% | +1.1% |
-| Lucia Kay McBath · House | **LLY** | buy | 2022-03-14 to 2026-08-11 | 2026-12-22 (1744d) | 3 trades, $3,003 - $45,000 | +411.0% | +458.1% | +421.1% | +89.3% | +2.0% |
-| Lucia Kay McBath (spouse) · House | **ANET** | buy | 2023-08-25 to 2025-07-25 | 2026-12-22 (1215d) | 8 trades, $8,008 - $120,000 | +400.4% | +418.6% | +418.3% | +75.2% | +3.6% |
+| Lucia Kay McBath (spouse) · House | **NVDA** | buy | 2019-08-23 to 2026-06-30 | 2026-12-22 (2678d) | 16 trades, $44,016 - $310,000 | +3256.4% | +5841.6% | +3394.7% | +187.8% | +4.1% |
+| Lucia Kay McBath (spouse) · House | **AVGO** | buy | 2019-08-23 to 2026-06-30 | 2026-12-22 (2678d) | 10 trades, $10,010 - $150,000 | +1606.1% | +2001.3% | +1661.3% | +187.8% | +3.2% |
+| Lucia Kay McBath (spouse) · House | **MU** | buy | 2023-02-23 to 2026-08-20 | 2026-12-22 (1398d) | 10 trades, $10,010 - $150,000 | +1237.4% | +1996.6% | +1146.0% | +93.2% | -6.8% |
+| Lucia Kay McBath (spouse) · House | **LLY** | buy | 2019-11-27 to 2026-09-23 | 2026-12-22 (2582d) | 7 trades, $7,007 - $105,000 | +1117.1% | +1229.2% | +1139.8% | +158.7% | +1.9% |
+| Lucia Kay McBath (spouse) · House | **WDC** | buy | 2025-02-06 to 2026-10-31 | 2026-12-22 (684d) | 6 trades, $6,006 - $90,000 | +625.1% | +1438.1% | +631.1% | +24.2% | +0.8% |
+| Lucia Kay McBath (spouse) · House | **AAPL** | buy | 2019-08-23 to 2026-07-22 | 2026-12-22 (2678d) | 19 trades, $33,019 - $320,000 | +603.1% | +638.1% | +605.0% | +187.8% | +0.3% |
+| Lucia Kay McBath · House | **NVDA** | buy | 2022-03-14 | 2026-12-22 (1744d) | $1,001 - $15,000 | +536.2% | +1026.2% | +562.4% | +88.7% | +4.1% |
+| Lucia Kay McBath · House | **GE** | buy | 2022-03-14 | 2026-12-22 (1744d) | $1,001 - $15,000 | +518.0% | +576.2% | +529.0% | +88.7% | +1.8% |
+| Lucia Kay McBath (spouse) · House | **AMD** | buy | 2023-02-23 to 2026-11-25 | 2026-12-22 (1398d) | 10 trades, $10,010 - $150,000 | +496.4% | +714.3% | +502.1% | +93.2% | +1.0% |
+| Lucia Kay McBath · House | **CEG** | buy | 2022-03-14 to 2025-11-13 | 2026-12-22 (1744d) | 3 trades, $3,003 - $45,000 | +469.5% | +716.4% | +468.9% | +88.7% | -0.1% |
+| Lucia Kay McBath (spouse) · House | **GE** | buy | 2023-02-23 to 2023-09-11 | 2026-12-22 (1398d) | 2 trades, $2,002 - $30,000 | +435.9% | +486.4% | +445.5% | +93.2% | +1.8% |
+| Lucia Kay McBath (spouse) · House | **PANW** | buy | 2023-02-23 to 2026-09-23 | 2026-12-22 (1398d) | 7 trades, $7,007 - $105,000 | +422.3% | +439.9% | +439.9% | +93.2% | +3.4% |
+| Lucia Kay McBath (spouse) · House | **META** | buy | 2022-10-05 to 2026-11-12 | 2026-12-22 (1539d) | 9 trades, $9,009 - $135,000 | +432.2% | +471.5% | +426.9% | +106.3% | -1.0% |
+| Lucia Kay McBath · House | **LLY** | buy | 2022-03-14 to 2026-08-11 | 2026-12-22 (1744d) | 3 trades, $3,003 - $45,000 | +411.0% | +458.1% | +420.5% | +88.7% | +1.9% |
+| Lucia Kay McBath (spouse) · House | **ANET** | buy | 2023-08-25 to 2025-07-25 | 2026-12-22 (1215d) | 8 trades, $8,008 - $120,000 | +400.4% | +418.9% | +416.8% | +74.7% | +3.3% |
 
 ## 3. Paper-trade watchlist: every new purchase disclosed today
 
