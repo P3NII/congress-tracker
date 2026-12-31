@@ -64414,5 +64414,21 @@
   "owner": "spouse",
   "amount": "$1,001 - $15,000",
   "description": "Underlying Asset of Peter L. Malkin Family 9 LLC."
+ },
+ {
+  "id": "H:20038123:0",
+  "chamber": "House",
+  "politician": "Mark Messmer",
+  "district": "IN08",
+  "filed": "2026-12-30",
+  "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+  "ticker": null,
+  "asset": "2026 Promissory Note",
+  "asset_type": "cs",
+  "type": "exchange",
+  "traded": "2026-12-15",
+  "owner": "self",
+  "amount": "$500,001 - $1,000,000",
+  "description": "Loan by filer (Rep. Messmer) to Messmer Mechanical, Inc. (Jasper, IN), a family-owned Indiana corporation, evidenced by an unsecured promissory note dated December 2026, in the principal amount of $550,000, bearing interest at 4.0% per annum, payable in 144 equal monthly installments of $4,815.41 be"
  }
 ]
